@@ -1,0 +1,6 @@
+# Runtime dependencies
+rumps>=0.4.0
+pynput>=1.7.6
+
+# Build-time only — needed to bundle into a standalone .app with py2app
+py2app>=0.28
